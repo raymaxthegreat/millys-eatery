@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu — Milly's Eatery</title>
+<meta name="description" content="Browse the full Milly's Eatery menu.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="logo">Milly's <span>Eatery</span></a>
+    <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="shop.html" aria-current="page">Menu</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="https://maps.app.goo.gl/cVZ3GEQ9SYebmRYn6" target="_blank" rel="noopener">Locate us</a>
+    </nav>
+    <button class="cart-btn" data-cart-open aria-label="Open cart">
+      Cart <span class="badge" data-cart-count>0</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="container">
+      <h1>Our menu</h1>
+      <p class="lead">Choose a dish, pick your portion size, and add it to your order.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="toolbar">
+        <div class="chips" id="filters"></div>
+        <div class="toolbar-right">
+          <input type="search" id="search" placeholder="Search the menu…" aria-label="Search the menu">
+          <select id="sort" aria-label="Sort dishes">
+            <option value="featured">Favourites first</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="name">Name A-Z</option>
+          </select>
+        </div>
+      </div>
+      <p class="result-count" id="result-count"></p>
+      <div class="grid" id="product-grid"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>&copy; <span id="year"></span> Milly's Eatery. All rights reserved.</p>
+    <p class="footer-links">
+      <a href="tel:0540212120">0540212120</a> / <a href="tel:0544742194">0544742194</a>
+      &nbsp;·&nbsp; <a href="https://maps.app.goo.gl/cVZ3GEQ9SYebmRYn6" target="_blank" rel="noopener">Locate us</a>
+    </p>
+  </div>
+</footer>
+
+<!-- Cart drawer -->
+<div class="overlay" data-cart-close></div>
+<aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+  <div class="cart-head">
+    <h2>Your order</h2>
+    <button class="icon-btn" data-cart-close aria-label="Close cart">✕</button>
+  </div>
+  <ul class="cart-items" id="cart-items"></ul>
+  <div class="cart-foot">
+    <div class="cart-total"><span>Total</span><strong id="cart-total">GH₵ 0</strong></div>
+    <a class="btn btn-block" href="tel:0540212120">Call 0540212120 to order</a>
+    <p class="cart-note">Tell us the items above when you call. Prefer the other line? 0544742194</p>
+    <button class="clear-btn" data-clear>Clear cart</button>
+  </div>
+</aside>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/shop.js"></script>
+</body>
+</html>

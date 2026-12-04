@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Milly's Eatery — Home-style Ghanaian food</title>
+<meta name="description" content="Banku, jollof, fufu, waakye and more. Order from Milly's Eatery.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="logo">Milly's <span>Eatery</span></a>
+    <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+    <nav class="nav-links">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="shop.html">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="https://maps.app.goo.gl/cVZ3GEQ9SYebmRYn6" target="_blank" rel="noopener">Locate us</a>
+    </nav>
+    <button class="cart-btn" data-cart-open aria-label="Open cart">
+      Cart <span class="badge" data-cart-count>0</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow">Home-style Ghanaian food</p>
+        <h1>Good food, made fresh and served with love.</h1>
+        <p class="lead">Banku, jollof, fufu, waakye and more. Pick the portion that suits your appetite and your pocket, then call us to order.</p>
+        <div class="hero-actions">
+          <a href="shop.html" class="btn">See the menu</a>
+          <a href="tel:0540212120" class="btn btn-ghost">Call to order</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="images/jollof.jpg" alt="Jollof rice with chicken, salad and egg">
+        <img src="images/banku.jpg" alt="Banku with grilled tilapia and pepper sauce">
+        <img src="images/fufu.jpg" alt="Fufu in groundnut soup">
+      </div>
+    </div>
+  </section>
+
+  <section class="perks">
+    <div class="container perks-grid">
+      <div><strong>Cooked fresh</strong><span>Home-style favourites</span></div>
+      <div><strong>Portions from GH₵ 15</strong><span>Choose what suits you</span></div>
+      <div><strong>Order by phone</strong><span>0540212120 / 0544742194</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="featured">
+    <div class="container">
+      <div class="section-head">
+        <h2>Customer favourites</h2>
+        <a href="shop.html" class="link">View full menu →</a>
+      </div>
+      <div class="grid" id="featured-grid"></div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>Browse the menu</h2>
+      </div>
+      <div class="category-grid" id="category-grid"></div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container about">
+      <h2>About us</h2>
+      <p>Milly's Eatery serves home-style Ghanaian favourites, from banku and fufu to jollof and waakye. Pick the portion that suits your appetite and budget, and give us a call to order.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="contact">
+    <div class="container about">
+      <h2>Contact us</h2>
+      <p>Call to place an order or ask what's on today.</p>
+      <p class="phones"><a href="tel:0540212120">0540212120</a> &nbsp;/&nbsp; <a href="tel:0544742194">0544742194</a></p>
+      <div class="hero-actions center">
+        <a href="tel:0540212120" class="btn">Call now</a>
+        <a href="https://maps.app.goo.gl/cVZ3GEQ9SYebmRYn6" class="btn btn-gold" target="_blank" rel="noopener">Locate us</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>&copy; <span id="year"></span> Milly's Eatery. All rights reserved.</p>
+    <p class="footer-links">
+      <a href="tel:0540212120">0540212120</a> / <a href="tel:0544742194">0544742194</a>
+      &nbsp;·&nbsp; <a href="https://maps.app.goo.gl/cVZ3GEQ9SYebmRYn6" target="_blank" rel="noopener">Locate us</a>
+    </p>
+  </div>
+</footer>
+
+<!-- Cart drawer -->
+<div class="overlay" data-cart-close></div>
+<aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+  <div class="cart-head">
+    <h2>Your order</h2>
+    <button class="icon-btn" data-cart-close aria-label="Close cart">✕</button>
+  </div>
+  <ul class="cart-items" id="cart-items"></ul>
+  <div class="cart-foot">
+    <div class="cart-total"><span>Total</span><strong id="cart-total">GH₵ 0</strong></div>
+    <a class="btn btn-block" href="tel:0540212120">Call 0540212120 to order</a>
+    <p class="cart-note">Tell us the items above when you call. Prefer the other line? 0544742194</p>
+    <button class="clear-btn" data-clear>Clear cart</button>
+  </div>
+</aside>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
